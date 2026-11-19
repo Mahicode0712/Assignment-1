@@ -1,0 +1,19 @@
+{
+  "name": "inventory-data-management-system",
+  "version": "1.0.0",
+  "description": "Assignment 3 - Inventory and Data Management System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2"
+  }
+}
